@@ -1,7 +1,7 @@
 # PiClock
 Custom made replacement of traditional Punchcard-Systems with NFC cards and a Raspberry Pi instead.
 
-![alt text](image.png)
+![PiClock](image.png)
 
 Materials required:
  - Raspberry Pi2 (32bit) (when tested on Pi 4 or newer struggled as it's 64bit and too fast)
